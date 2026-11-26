@@ -121,7 +121,7 @@ return {
             j_neb_treasure = {
                 name = 'Treasure Map',
                 text = {
-                    '{C:money}$#1#{} if hand contains',
+                    '{C:money}+$#1#{} if hand contains',
                     '{C:attention}5{} scoring cards, and',
                     '{C:attention}exactly one{} is {C:attention}Debuffed{}'
                 }
