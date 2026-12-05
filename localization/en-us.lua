@@ -478,7 +478,7 @@ return {
                 name = 'Enchanted Book',
                 text = {
                     "Joker to the {C:attention}right",
-                    'Gains {C:money}+$#1#{} of {C:attention}sell value',
+                    'gains {C:money}+$#1#{} of {C:attention}sell value',
                     'when Blind is defeated'
                 }
             },
