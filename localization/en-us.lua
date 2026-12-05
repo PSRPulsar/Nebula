@@ -122,7 +122,7 @@ return {
                 name = 'Treasure Map',
                 text = {
                     '{C:money}+$#1#{} if hand contains',
-                    '{C:attention}5{} scoring cards, and',
+                    '{C:attention}5{} scoring cards and',
                     '{C:attention}exactly one{} is {C:attention}Debuffed{}'
                 }
             },
@@ -210,8 +210,8 @@ return {
                     '{C:inactive}(Currently {X:mult,C:white}X#1#{C:inactive} Mult)'
                 }
             },
-            j_neb_pyth = {
-                name = 'Pythadodendron',
+            j_neb_pytha = {
+                name = 'Pythadendron',
                 text = {
                     "Multiply this Joker's Mult by",
                     '{X:mult,C:white}X#2#{} Mult for each {C:diamonds}Diamonds{} card',
